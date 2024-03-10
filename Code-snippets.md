@@ -40,6 +40,18 @@ Text(
 )
 ```
 
+Arrange or align the signature text composable so that it is aligned to the center of the screen:
+
+```kotlin
+Text(
+    text = from,
+    fontSize = 26.sp,
+    modifier = Modifier
+        .padding(16.dp)
+        .align(alignment = Alignment.CenterHorizontally)
+)
+```
+
 Align the Text to the right and set a padding
 
 ```kotlin
