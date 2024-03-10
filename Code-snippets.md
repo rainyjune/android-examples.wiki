@@ -131,3 +131,14 @@ fun GreetingText(message: String, from: String, modifier: Modifier = Modifier) {
     }
 }
 ```
+
+Add an Image component:
+
+```kotlin
+Image(
+     painter = image,
+     contentDescription = null,
+     contentScale = ContentScale.Crop,
+    alpha = 0.5f
+)
+```
