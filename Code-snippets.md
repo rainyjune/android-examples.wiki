@@ -7,3 +7,14 @@ fun Greeting(name: String) {
 }
 ```
 
+Example of a Preview
+
+```kotlin
+@Preview(showBackground = true)
+@Composable
+fun BirthdayCardPreview() {
+    HappyBirthdayTheme {
+        Greeting("Android")
+    }
+}
+```
