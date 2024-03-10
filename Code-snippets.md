@@ -47,3 +47,23 @@ fun GreetingText(message: String, from: String, modifier: Modifier = Modifier) {
     }
 }
 ```
+
+Arrange the text elements in a column
+
+
+```kotlin
+@Composable
+fun GreetingText(message: String, from: String, modifier: Modifier = Modifier) {
+    Column(modifier = modifier) {
+        Text(
+            text = message,
+            fontSize = 100.sp,
+            lineHeight = 116.sp
+        )
+        Text(
+            text = from,
+            fontSize = 36.sp
+        )
+    }
+}
+```
