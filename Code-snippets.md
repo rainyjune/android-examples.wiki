@@ -18,3 +18,12 @@ fun BirthdayCardPreview() {
     }
 }
 ```
+
+Change font size
+
+```kotlin
+Text(
+    text = message,
+    fontSize = 100.sp
+)
+```
