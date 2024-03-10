@@ -24,6 +24,7 @@ Change font size
 ```kotlin
 Text(
     text = message,
-    fontSize = 100.sp
+    fontSize = 100.sp,
+    lineHeight = 116.sp,
 )
 ```
