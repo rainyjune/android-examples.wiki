@@ -28,3 +28,22 @@ Text(
     lineHeight = 116.sp,
 )
 ```
+
+Arrange the text elements in a row
+
+```kotlin
+@Composable
+fun GreetingText(message: String, from: String, modifier: Modifier = Modifier) {
+    Row {
+        Text(
+            text = message,
+            fontSize = 100.sp,
+            lineHeight = 116.sp,
+        )
+        Text(
+            text = from,
+            fontSize = 36.sp
+        )
+    }
+}
+```
