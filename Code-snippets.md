@@ -135,6 +135,7 @@ fun GreetingText(message: String, from: String, modifier: Modifier = Modifier) {
 Add an Image component:
 
 ```kotlin
+val image = painterResource(id = R.drawable.androidparty)
 Image(
      painter = image,
      contentDescription = null,
