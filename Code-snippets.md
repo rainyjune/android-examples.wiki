@@ -40,6 +40,18 @@ Text(
 )
 ```
 
+Align the Text to the right and set a padding
+
+```kotlin
+Text(
+    text = from,
+    fontSize = 36.sp,
+    modifier = Modifier
+        .padding(16.dp)
+        .align(alignment = Alignment.End)
+)
+```
+
 Arrange the text elements in a row
 
 ```kotlin
