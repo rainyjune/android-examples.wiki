@@ -104,3 +104,30 @@ fun GreetingText(message: String, from: String, modifier: Modifier = Modifier) {
     }
 }
 ```
+
+Pass the modifier attribute(s) along with the modifier from the parent composable:
+
+```kotlin
+// onCreate
+Surface(
+    //...
+) {
+    GreetingText(
+        message = "Happy Birthday Sam!",
+        from = "From Emma",
+        modifier = Modifier.padding(8.dp)
+    )
+}
+```
+
+```kotlin
+@Composable
+fun GreetingText(message: String, from: String, modifier: Modifier = Modifier) {
+    Column(
+        verticalArrangement = Arrangement.Center,
+        modifier = modifier
+    ) {
+        // ...
+    }
+}
+```
