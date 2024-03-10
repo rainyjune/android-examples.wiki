@@ -29,6 +29,17 @@ Text(
 )
 ```
 
+Align the text element to the center
+
+```kotlin
+Text(
+    text = message,
+    fontSize = 100.sp,
+    lineHeight = 116.sp,
+    textAlign = TextAlign.Center
+)
+```
+
 Arrange the text elements in a row
 
 ```kotlin
