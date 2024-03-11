@@ -19,6 +19,16 @@ fun BirthdayCardPreview() {
 }
 ```
 
+Justify text align:
+
+```kotlin
+Text(
+    text = shortDescription,
+    textAlign = TextAlign.Justify,
+    modifier = modifier.padding(start = 16.dp, end = 16.dp)
+)
+```
+
 Change font size
 
 ```kotlin
