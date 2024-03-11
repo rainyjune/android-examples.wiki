@@ -179,3 +179,22 @@ Image(
     alpha = 0.5f
 )
 ```
+
+A square layout
+
+```kotlin
+
+Column(...){
+    // First row, which displays info on Text and Image composable functions
+    Row(Modifier.weight(1f)) {
+        // Quadrant to be displayed on first half of the screen
+        ComposableInforCard(modifier = Modifier.weight(1f)...)
+        // Quadrant to be displayed on second half of the screen
+        ComposableInforCard(modifier = Modifier.weight(1f)...)
+    }
+    // Second row, which displays info on Row and Column composable functions
+    Row(Modifier.weight(1f)) {
+        ...
+    }
+}
+```
