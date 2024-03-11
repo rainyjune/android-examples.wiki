@@ -127,6 +127,20 @@ fun GreetingText(message: String, from: String, modifier: Modifier = Modifier) {
 }
 ```
 
+Align Column items to center:
+
+```kotlin
+Column(
+        modifier = Modifier
+            .fillMaxWidth()
+            .fillMaxHeight(),
+        verticalArrangement = Arrangement.Center,
+        horizontalAlignment = Alignment.CenterHorizontally
+){
+//...
+}
+```
+
 Pass the modifier attribute(s) along with the modifier from the parent composable:
 
 ```kotlin
